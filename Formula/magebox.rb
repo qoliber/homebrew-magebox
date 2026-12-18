@@ -4,28 +4,28 @@
 class Magebox < Formula
   desc "Fast, native Magento development environment"
   homepage "https://magebox.dev"
-  version "2.2.4"
+  version "2.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/qoliber/magebox/releases/download/v#{version}/magebox-darwin-arm64"
-      sha256 "2a4b88782610eb50b65405425f55ed0b85c6a39441c175b5e661e75b7c39009d"
+      sha256 "ec1d58af775d85407636fd5152aa013cca0bf8601e6fe250d0c5be779bb8758b"
     end
     on_intel do
       url "https://github.com/qoliber/magebox/releases/download/v#{version}/magebox-darwin-amd64"
-      sha256 "c6d89e0d1ee1ad79d10866529f46833cd013f4134b7d27d06622d9c153c546d7"
+      sha256 "3a611ac40e8446faf735e0bc85289e2756d05457134316d0b0ce93abd1981bbb"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/qoliber/magebox/releases/download/v#{version}/magebox-linux-arm64"
-      sha256 "22a5f666f3c205e7b47c7b56ec8292c4fe386c7a2779e685f3a20492eb378726"
+      sha256 "94957f85d8e48730bffb05e19791d8bdad50f87f47b166d1e6dd2490568543c7"
     end
     on_intel do
       url "https://github.com/qoliber/magebox/releases/download/v#{version}/magebox-linux-amd64"
-      sha256 "2b66e741e4ac6ab909aa73135a2ed4c8dbda6ede8b6bfa8843ee5ec2b87e5c83"
+      sha256 "5d06e2f436053fe583aed606330e47db1c52e5d681ade1366fccd6cde1c0646b"
     end
   end
 
